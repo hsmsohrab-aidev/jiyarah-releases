@@ -1,8 +1,8 @@
 {
- "versionCode": 18,
- "versionName": "0.7.2",
- "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.2/Jiyarah-0.7.2.apk",
- "notes_en": "No more crash on the statistics page. Tabs always open on their first page, and Back returns to the page you came from. Flags before country names. Clearer Send information button. Support page shows the amounts first. Biographies and terms from Sufigraphy. 279 sourced records of the graves of the Sahaba, Tabi'in, Imams and martyrs.",
- "notes_bn": "পরিসংখ্যান পাতায় অ্যাপ আর বন্ধ হবে না। নিচের ট্যাবে চাপলে সবসময় প্রথম পাতা খোলে, আর ব্যাক চাপলে আগের পাতায় ফেরে। দেশের নামের আগে পতাকা। তথ্য পাঠানোর বোতাম এখন স্পষ্ট। সহায়তা পাতায় টাকার পরিমাণ উপরে। সুফিগ্রাফির জীবনী ও পরিভাষা। সাহাবা, তাবেয়ি, ইমাম ও শহীদদের ২৭৯টি মাজারের সূত্রসহ তথ্য।",
+ "versionCode": 19,
+ "versionName": "0.7.3",
+ "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.3/Jiyarah-0.7.3.apk",
+ "notes_en": "The Listen button now plays a professional narrator's voice (being added day by day; the phone's voice reads the rest). Shrines abroad named in English and Bengali instead of Arabic, Chinese and other scripts. 35 records that are not shrines removed. Pages for 50 more Sufigraphy biographies.",
+ "notes_bn": "শুনুন বোতামে এখন পেশাদার কথকের কণ্ঠ (প্রতিদিন নতুন যোগ হচ্ছে, বাকিগুলো ফোনের কণ্ঠে পড়া হবে)। দেশের বাইরের মাজারের নাম আরবি, চীনা বা অন্য হরফের বদলে বাংলা ও ইংরেজিতে। মাজার নয় এমন ৩৫টি তথ্য সরানো হয়েছে। সুফিগ্রাফির আরও ৫০টি জীবনীর আলাদা পাতা।",
  "published": "2026-11-28"
 }
