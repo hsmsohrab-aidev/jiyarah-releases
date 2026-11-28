@@ -1,7 +1,7 @@
 {
  "published": "2026-11-28",
- "notes_en": "4,803 shrines in 69 countries outside Bangladesh; Bangladesh list recounted to 2,920",
- "notes_bn": "বাংলাদেশের বাইরে ৬৯টি দেশে ৪,৮০৩টি মাজার; বাংলাদেশের তালিকা নতুন করে গোনা হয়েছে, মোট ২,৯২০টি",
+ "notes_en": "4,941 places outside Bangladesh: graves of the Sahaba, Tabi'in, Imams and Shuhada, Jannat al Baqi and Jannat al Mualla, the Sirikotia darbars",
+ "notes_bn": "বাংলাদেশের বাইরে ৪,৯৪১টি স্থান: সাহাবি, তাবেয়ি, ইমাম ও শহীদদের কবর, জান্নাতুল বাকি ও জান্নাতুল মুআল্লা, সিরিকোটি সিলসিলার দরবার",
  "dataVersion": 20261126214602,
  "count": 3035,
  "minApp": 0,
@@ -21,14 +21,14 @@
   }
  },
  "world": {
-  "version": 20261127115617,
-  "count": 4803,
+  "version": 20261128223553,
+  "count": 4941,
   "minApp": 0,
-  "generated_at": "2026-11-27T11:56:17Z",
+  "generated_at": "2026-11-28T22:35:53Z",
   "file": {
-   "url": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/world-20261127115617/places_world.json.gz",
-   "size": 263125,
-   "sha256": "9cf874768845e7ede96871d3bdedbb8d266779d7b95332b3c838c7603686a953",
+   "url": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/world-20261128223553/places_world.json.gz",
+   "size": 411947,
+   "sha256": "7ba5134a2583856e6bf8444b69e6e13c2e1d590b99ff68ad4017fb9bc4ab6a1c",
    "gzip": true
   }
  }
