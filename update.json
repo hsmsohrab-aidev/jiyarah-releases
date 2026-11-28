@@ -1,12 +1,12 @@
 {
- "versionCode": 21,
- "versionName": "0.7.5",
- "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.5/Jiyarah-0.7.5.apk",
- "notes_en": "Places of ziyarat near you now sit above this month's intention, with a See all button. New design for the statistics page. Safer updates and links.",
- "notes_bn": "নিকটবর্তী যিয়ারতের স্থানসমূহ এখন এ মাসে যিয়ারতের নিয়তের উপরে, সাথে সব দেখুন বোতাম। পরিসংখ্যান পাতার নতুন নকশা। সব জায়গায় যিয়ারত বানান। আপডেট ও লিংক আরও নিরাপদ।",
+ "versionCode": 22,
+ "versionName": "0.7.6",
+ "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.6/Jiyarah-0.7.6.apk",
+ "notes_en": "The app's Bengali name is now written যিয়ারাহ.",
+ "notes_bn": "অ্যাপের নাম এখন যিয়ারাহ বানানে লেখা।",
  "published": "2026-11-28",
  "apk_abi": {
-  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.5/Jiyarah-0.7.5-arm64-v8a.apk",
-  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.5/Jiyarah-0.7.5-armeabi-v7a.apk"
+  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.6/Jiyarah-0.7.6-arm64-v8a.apk",
+  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.6/Jiyarah-0.7.6-armeabi-v7a.apk"
  }
 }
