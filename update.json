@@ -1,8 +1,12 @@
 {
- "versionCode": 19,
- "versionName": "0.7.3",
- "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.3/Jiyarah-0.7.3.apk",
- "notes_en": "The Listen button now plays a professional narrator's voice (being added day by day; the phone's voice reads the rest). Shrines abroad named in English and Bengali instead of Arabic, Chinese and other scripts. 35 records that are not shrines removed. Pages for 50 more Sufigraphy biographies.",
- "notes_bn": "শুনুন বোতামে এখন পেশাদার কথকের কণ্ঠ (প্রতিদিন নতুন যোগ হচ্ছে, বাকিগুলো ফোনের কণ্ঠে পড়া হবে)। দেশের বাইরের মাজারের নাম আরবি, চীনা বা অন্য হরফের বদলে বাংলা ও ইংরেজিতে। মাজার নয় এমন ৩৫টি তথ্য সরানো হয়েছে। সুফিগ্রাফির আরও ৫০টি জীবনীর আলাদা পাতা।",
- "published": "2026-11-28"
+ "versionCode": 20,
+ "versionName": "0.7.4",
+ "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.4/Jiyarah-0.7.4.apk",
+ "notes_en": "Smaller download: the update now fetches only the part for your phone (about 10 MB instead of 14 MB). More recordings in the narrator's voice.",
+ "notes_bn": "আপডেট এখন ছোট: শুধু আপনার ফোনের জন্য দরকারি অংশ নামবে (১৪ MB এর বদলে প্রায় ১০ MB)। কথকের কণ্ঠে আরও অডিও যোগ হয়েছে।",
+ "published": "2026-11-28",
+ "apk_abi": {
+  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.4/Jiyarah-0.7.4-arm64-v8a.apk",
+  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.4/Jiyarah-0.7.4-armeabi-v7a.apk"
+ }
 }
