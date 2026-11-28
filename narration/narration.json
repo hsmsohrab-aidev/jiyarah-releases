@@ -1,0 +1,79 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Cruz",
+ "generated_at": "2026-11-28T20:01:40Z",
+ "items": {
+  "saint/ahmadullah": {
+   "bn": {
+    "file": "saint_ahmadullah_bn.mp3",
+    "sha256": "4b8fc49f787bb0f1b786202c830a92225641b3554a6dc551dfe4abfa53076a1d",
+    "bytes": 300096,
+    "seconds": 50.0
+   }
+  },
+  "saint/amanat": {
+   "bn": {
+    "file": "saint_amanat_bn.mp3",
+    "sha256": "724b0448731b52d521e97f735c24f03592063270588c134800ef59da30ad6a5d",
+    "bytes": 332208,
+    "seconds": 55.4
+   }
+  },
+  "saint/babab": {
+   "bn": {
+    "file": "saint_babab_bn.mp3",
+    "sha256": "ecf3daa4759f02291836a5d0a23a238aa5fb263c8c2c771d468bc0c4ebb3e3e9",
+    "bytes": 241488,
+    "seconds": 40.2
+   }
+  },
+  "saint/bayazid": {
+   "bn": {
+    "file": "saint_bayazid_bn.mp3",
+    "sha256": "4f14ebd293a61c584e89372721171d9dc707cca53a3a88cee63f9c8db21cce52",
+    "bytes": 303840,
+    "seconds": 50.6
+   }
+  },
+  "saint/farid": {
+   "bn": {
+    "file": "saint_farid_bn.mp3",
+    "sha256": "4286711efdf6a841d54019d1941ef83d7d7df1422a14ff12ffe329372a47aa0b",
+    "bytes": 268128,
+    "seconds": 44.7
+   }
+  },
+  "saint/kaki": {
+   "bn": {
+    "file": "saint_kaki_bn.mp3",
+    "sha256": "affd8c358479b6873c85288925ef718154f5bae8a2035977f29a92039aa681f3",
+    "bytes": 262368,
+    "seconds": 43.7
+   }
+  },
+  "saint/muinuddin": {
+   "bn": {
+    "file": "saint_muinuddin_bn.mp3",
+    "sha256": "5132cbb835f836e9ab30884035590853201139f3139132e7064d76b7a6ff6326",
+    "bytes": 293760,
+    "seconds": 49.0
+   }
+  },
+  "saint/nizamuddin": {
+   "bn": {
+    "file": "saint_nizamuddin_bn.mp3",
+    "sha256": "e6e1885935f42166601c6ee4e805b94db3f558398131de308f03273e58eea7da",
+    "bytes": 264960,
+    "seconds": 44.2
+   }
+  },
+  "saint/shahjalal": {
+   "bn": {
+    "file": "saint_shahjalal_bn.mp3",
+    "sha256": "a80a1d25f1a4ed2ec29629600d798120efa6161bcffbc61134244434b42de417",
+    "bytes": 335088,
+    "seconds": 55.8
+   }
+  }
+ }
+}
