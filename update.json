@@ -1,12 +1,12 @@
 {
- "versionCode": 20,
- "versionName": "0.7.4",
- "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.4/Jiyarah-0.7.4.apk",
- "notes_en": "Smaller download: the update now fetches only the part for your phone (about 10 MB instead of 14 MB). More recordings in the narrator's voice.",
- "notes_bn": "আপডেট এখন ছোট: শুধু আপনার ফোনের জন্য দরকারি অংশ নামবে (১৪ MB এর বদলে প্রায় ১০ MB)। কথকের কণ্ঠে আরও অডিও যোগ হয়েছে।",
+ "versionCode": 21,
+ "versionName": "0.7.5",
+ "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.5/Jiyarah-0.7.5.apk",
+ "notes_en": "Places of ziyarat near you now sit above this month's intention, with a See all button. New design for the statistics page. Safer updates and links.",
+ "notes_bn": "নিকটবর্তী যিয়ারতের স্থানসমূহ এখন এ মাসে যিয়ারতের নিয়তের উপরে, সাথে সব দেখুন বোতাম। পরিসংখ্যান পাতার নতুন নকশা। সব জায়গায় যিয়ারত বানান। আপডেট ও লিংক আরও নিরাপদ।",
  "published": "2026-11-28",
  "apk_abi": {
-  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.4/Jiyarah-0.7.4-arm64-v8a.apk",
-  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.4/Jiyarah-0.7.4-armeabi-v7a.apk"
+  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.5/Jiyarah-0.7.5-arm64-v8a.apk",
+  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.5/Jiyarah-0.7.5-armeabi-v7a.apk"
  }
 }
