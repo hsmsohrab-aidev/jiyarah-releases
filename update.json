@@ -1,12 +1,12 @@
 {
- "versionCode": 22,
- "versionName": "0.7.6",
- "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.6/Jiyarah-0.7.6.apk",
- "notes_en": "The app's Bengali name is now written যিয়ারাহ.",
- "notes_bn": "অ্যাপের নাম এখন যিয়ারাহ বানানে লেখা।",
+ "versionCode": 23,
+ "versionName": "0.7.7",
+ "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.7/Jiyarah-0.7.7.apk",
+ "notes_en": "Graves of the Sahaba, Tabi'in, Imams and Shuhada with Jannat al Baqi and Jannat al Mualla; the Sirikotia darbars in Pakistan; Ala Hazrat's dargah with his life; all Sufigraphy biographies; Bangladesh count fixed",
+ "notes_bn": "সাহাবি, তাবেয়ি, ইমাম ও শহীদদের কবর, জান্নাতুল বাকি ও জান্নাতুল মুআল্লা; পাকিস্তানে সিরিকোটি সিলসিলার দরবার; আলা হযরতের দরগাহ ও জীবনী; সুফিগ্রাফির সব জীবনী; বাংলাদেশের সংখ্যা ঠিক করা হয়েছে",
  "published": "2026-11-28",
  "apk_abi": {
-  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.6/Jiyarah-0.7.6-arm64-v8a.apk",
-  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.6/Jiyarah-0.7.6-armeabi-v7a.apk"
+  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.7/Jiyarah-0.7.7-arm64-v8a.apk",
+  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.7/Jiyarah-0.7.7-armeabi-v7a.apk"
  }
 }
