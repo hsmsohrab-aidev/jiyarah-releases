@@ -1,7 +1,7 @@
 {
  "model": "gemini-3.8-flash-tts",
  "voice": "Cruz",
- "generated_at": "2026-11-28T20:01:40Z",
+ "generated_at": "2026-11-28T20:09:56Z",
  "items": {
   "saint/ahmadullah": {
    "bn": {
@@ -33,6 +33,12 @@
     "sha256": "4f14ebd293a61c584e89372721171d9dc707cca53a3a88cee63f9c8db21cce52",
     "bytes": 303840,
     "seconds": 50.6
+   },
+   "en": {
+    "file": "saint_bayazid_en.mp3",
+    "sha256": "36bf7ceb7d6af7162eb64d2f94b2a91ddbb7bf243076c2fd392a9c808447393f",
+    "bytes": 232848,
+    "seconds": 38.8
    }
   },
   "saint/farid": {
@@ -49,6 +55,14 @@
     "sha256": "affd8c358479b6873c85288925ef718154f5bae8a2035977f29a92039aa681f3",
     "bytes": 262368,
     "seconds": 43.7
+   }
+  },
+  "saint/khusrau": {
+   "bn": {
+    "file": "saint_khusrau_bn.mp3",
+    "sha256": "07facf632ceff4e7ed418c67540c0043046a00ea749bce22fcf59dc92f5f0b88",
+    "bytes": 242208,
+    "seconds": 40.3
    }
   },
   "saint/muinuddin": {
