@@ -1,7 +1,7 @@
 {
  "model": "gemini-3.8-flash-tts",
  "voice": "Cruz",
- "generated_at": "2026-11-28T20:30:07Z",
+ "generated_at": "2026-12-03T21:00:32Z",
  "items": {
   "saint/ahmadullah": {
    "bn": {
@@ -17,6 +17,20 @@
     "sha256": "724b0448731b52d521e97f735c24f03592063270588c134800ef59da30ad6a5d",
     "bytes": 332208,
     "seconds": 55.4
+   },
+   "en": {
+    "file": "saint_amanat_en.mp3",
+    "sha256": "0dbdcb5ece973be083b906e980ad0a4d3dd1604e0a674d3f7b30068848ee79b5",
+    "bytes": 278496,
+    "seconds": 46.4
+   }
+  },
+  "saint/ampel": {
+   "bn": {
+    "file": "saint_ampel_bn.mp3",
+    "sha256": "e82207253cc039b0673a6be373e19fee91eacf0591953289e3e7af0f998ab9f6",
+    "bytes": 260064,
+    "seconds": 43.3
    }
   },
   "saint/babab": {
@@ -25,6 +39,22 @@
     "sha256": "ecf3daa4759f02291836a5d0a23a238aa5fb263c8c2c771d468bc0c4ebb3e3e9",
     "bytes": 241488,
     "seconds": 40.2
+   }
+  },
+  "saint/badawi": {
+   "bn": {
+    "file": "saint_badawi_bn.mp3",
+    "sha256": "31c524f2249bf34ac6d38918165dcb32b66c4a8f3b75c24be546e89845df6c7f",
+    "bytes": 196128,
+    "seconds": 32.6
+   }
+  },
+  "saint/bamba": {
+   "bn": {
+    "file": "saint_bamba_bn.mp3",
+    "sha256": "86149486b7d2898cd8f7032d3f451d903944f9f8aa372f44433cca0ebeb4f374",
+    "bytes": 210672,
+    "seconds": 35.0
    }
   },
   "saint/bayazid": {
@@ -41,12 +71,36 @@
     "seconds": 38.8
    }
   },
+  "saint/bektash": {
+   "bn": {
+    "file": "saint_bektash_bn.mp3",
+    "sha256": "76fe0f8e36b8be68d2d47ee9818d82cf7ab85feb4f21d2bbf7c0334b02bf8d0e",
+    "bytes": 183024,
+    "seconds": 30.4
+   }
+  },
   "saint/farid": {
    "bn": {
     "file": "saint_farid_bn.mp3",
     "sha256": "4286711efdf6a841d54019d1941ef83d7d7df1422a14ff12ffe329372a47aa0b",
     "bytes": 268128,
     "seconds": 44.7
+   }
+  },
+  "saint/gilani": {
+   "bn": {
+    "file": "saint_gilani_bn.mp3",
+    "sha256": "825e9d3f662f3acbfb3b6f9ac969920ab61e4db8b7e6e7f40b738c8c4269a6f4",
+    "bytes": 273168,
+    "seconds": 45.5
+   }
+  },
+  "saint/hujwiri": {
+   "bn": {
+    "file": "saint_hujwiri_bn.mp3",
+    "sha256": "608c317f933017c24024cd835505cf633ed6d90dedbd2561b5f62ebdf305eac7",
+    "bytes": 229968,
+    "seconds": 38.3
    }
   },
   "saint/kaki": {
@@ -73,6 +127,14 @@
     "seconds": 49.0
    }
   },
+  "saint/naqshband": {
+   "bn": {
+    "file": "saint_naqshband_bn.mp3",
+    "sha256": "4d434624ab32cfc727cc5f24d5e24b230d75ab6bc97033fa6e7f2e7dacf873be",
+    "bytes": 255600,
+    "seconds": 42.5
+   }
+  },
   "saint/nizamuddin": {
    "bn": {
     "file": "saint_nizamuddin_bn.mp3",
@@ -81,12 +143,60 @@
     "seconds": 44.2
    }
   },
+  "saint/rumi": {
+   "bn": {
+    "file": "saint_rumi_bn.mp3",
+    "sha256": "a5d5fcbd6c25c08be52ebec9b2f1f5cbea694859043cd61e7dc06e1f0052b935",
+    "bytes": 292176,
+    "seconds": 48.6
+   }
+  },
   "saint/shahjalal": {
    "bn": {
     "file": "saint_shahjalal_bn.mp3",
     "sha256": "a80a1d25f1a4ed2ec29629600d798120efa6161bcffbc61134244434b42de417",
     "bytes": 335088,
     "seconds": 55.8
+   }
+  },
+  "saint/tijani": {
+   "bn": {
+    "file": "saint_tijani_bn.mp3",
+    "sha256": "49ea61ef7a306f3adf48faef3085c5b7f0eb452a3306a7bac02fd2a86efb1375",
+    "bytes": 220464,
+    "seconds": 36.7
+   }
+  },
+  "saint/yasawi": {
+   "bn": {
+    "file": "saint_yasawi_bn.mp3",
+    "sha256": "cf7ae7ddad781f8cf3837b9c2e58d157b3dbd6622a8b5d76293d1d3c454d63c2",
+    "bytes": 220320,
+    "seconds": 36.6
+   }
+  },
+  "shrine/amanat": {
+   "bn": {
+    "file": "shrine_amanat_bn.mp3",
+    "sha256": "a0fe5c5b955d83feeb539790c1973ef36532a83a2a7835d213ac758ac39a4586",
+    "bytes": 460656,
+    "seconds": 76.7
+   }
+  },
+  "shrine/bayazid": {
+   "bn": {
+    "file": "shrine_bayazid_bn.mp3",
+    "sha256": "ca984f3aef58ca74624b440f56ead28e189ed5be4b99fcdeb5a672c50eebb66f",
+    "bytes": 505728,
+    "seconds": 84.2
+   }
+  },
+  "shrine/maizbhandar": {
+   "bn": {
+    "file": "shrine_maizbhandar_bn.mp3",
+    "sha256": "7d6b8ee56630067d31ca840271d2110c00db28f90385d495c0ba464cce322bd2",
+    "bytes": 371376,
+    "seconds": 61.8
    }
   }
  }
