@@ -1,12 +1,12 @@
 {
- "versionCode": 24,
- "versionName": "0.7.8",
- "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.8/Jiyarah-0.7.8.apk",
- "notes_en": "Real photos of mazars on place pages (a drawing where there is none), a map corner that opens the Map, Listen as a full player with pause, slider, skip and speed, and new descriptions including Chohar Sharif and Sirikot",
- "notes_bn": "মাজারের পাতায় আসল ছবি (না থাকলে আঁকা ছবি), কোণার ম্যাপে চাপলে ম্যাপ খোলে, শুনুন এখন পুরো প্লেয়ার: বিরতি, টেনে আগে পিছে যাওয়া, গতি বদলানো, আর চৌহর শরীফ ও সিরিকোটসহ নতুন পরিচিতি",
+ "versionCode": 25,
+ "versionName": "0.7.9",
+ "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.9/Jiyarah-0.7.9.apk",
+ "notes_en": "Distances to nearby places are now right: the app uses precise GPS, refreshes the position every minute and gives an honest walking time. Directions shows the real road route.",
+ "notes_bn": "নিকটবর্তী মাজারের দূরত্ব এখন সঠিক: অ্যাপ সুনির্দিষ্ট জিপিএস নেয়, প্রতি মিনিটে অবস্থান হালনাগাদ করে, আর হাঁটার সময় ঠিকভাবে দেখায়। আসল রাস্তার পথ জানতে পথ দেখুন চাপুন।",
  "published": "2026-12-03",
  "apk_abi": {
-  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.8/Jiyarah-0.7.8-arm64-v8a.apk",
-  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.8/Jiyarah-0.7.8-armeabi-v7a.apk"
+  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.9/Jiyarah-0.7.9-arm64-v8a.apk",
+  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.9/Jiyarah-0.7.9-armeabi-v7a.apk"
  }
 }
