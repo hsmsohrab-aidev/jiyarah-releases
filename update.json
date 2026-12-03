@@ -1,12 +1,12 @@
 {
- "versionCode": 23,
- "versionName": "0.7.7",
- "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.7/Jiyarah-0.7.7.apk",
- "notes_en": "Graves of the Sahaba, Tabi'in, Imams and Shuhada with Jannat al Baqi and Jannat al Mualla; the Sirikotia darbars in Pakistan; Ala Hazrat's dargah with his life; all Sufigraphy biographies; Bangladesh count fixed",
- "notes_bn": "সাহাবি, তাবেয়ি, ইমাম ও শহীদদের কবর, জান্নাতুল বাকি ও জান্নাতুল মুআল্লা; পাকিস্তানে সিরিকোটি সিলসিলার দরবার; আলা হযরতের দরগাহ ও জীবনী; সুফিগ্রাফির সব জীবনী; বাংলাদেশের সংখ্যা ঠিক করা হয়েছে",
- "published": "2026-11-28",
+ "versionCode": 24,
+ "versionName": "0.7.8",
+ "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.8/Jiyarah-0.7.8.apk",
+ "notes_en": "Real photos of mazars on place pages (a drawing where there is none), a map corner that opens the Map, Listen as a full player with pause, slider, skip and speed, and new descriptions including Chohar Sharif and Sirikot",
+ "notes_bn": "মাজারের পাতায় আসল ছবি (না থাকলে আঁকা ছবি), কোণার ম্যাপে চাপলে ম্যাপ খোলে, শুনুন এখন পুরো প্লেয়ার: বিরতি, টেনে আগে পিছে যাওয়া, গতি বদলানো, আর চৌহর শরীফ ও সিরিকোটসহ নতুন পরিচিতি",
+ "published": "2026-12-03",
  "apk_abi": {
-  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.7/Jiyarah-0.7.7-arm64-v8a.apk",
-  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.7/Jiyarah-0.7.7-armeabi-v7a.apk"
+  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.8/Jiyarah-0.7.8-arm64-v8a.apk",
+  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.8/Jiyarah-0.7.8-armeabi-v7a.apk"
  }
 }
