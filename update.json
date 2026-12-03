@@ -1,12 +1,12 @@
 {
- "versionCode": 25,
- "versionName": "0.7.9",
- "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.9/Jiyarah-0.7.9.apk",
- "notes_en": "Distances to nearby places are now right: the app uses precise GPS, refreshes the position every minute and gives an honest walking time. Directions shows the real road route.",
- "notes_bn": "নিকটবর্তী মাজারের দূরত্ব এখন সঠিক: অ্যাপ সুনির্দিষ্ট জিপিএস নেয়, প্রতি মিনিটে অবস্থান হালনাগাদ করে, আর হাঁটার সময় ঠিকভাবে দেখায়। আসল রাস্তার পথ জানতে পথ দেখুন চাপুন।",
+ "versionCode": 26,
+ "versionName": "0.8.0",
+ "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.0/Jiyarah-0.8.0.apk",
+ "notes_en": "Own profile pages for Syed Ahmad Shah Sirikoti, Syed Muhammad Tayyab Shah and Khwaja Abdur Rahman Chohrvi; Fultali, Chharchina, Jaunpuri and Enayetpur darbars added; one sources list on place pages; a location crash fixed.",
+ "notes_bn": "সৈয়দ আহমদ শাহ সিরিকোটি, সৈয়দ মুহাম্মদ তৈয়্যব শাহ ও খাজা আবদুর রহমান চৌহরভীর নিজস্ব প্রোফাইল; ফুলতলী, ছারছীনা, জৌনপুরী ও এনায়েতপুর দরবার যোগ হয়েছে; মাজারের পাতায় সূত্রের একটাই তালিকা; লোকেশনের একটি সমস্যা ঠিক করা হয়েছে।",
  "published": "2026-12-03",
  "apk_abi": {
-  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.9/Jiyarah-0.7.9-arm64-v8a.apk",
-  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.7.9/Jiyarah-0.7.9-armeabi-v7a.apk"
+  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.0/Jiyarah-0.8.0-arm64-v8a.apk",
+  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.0/Jiyarah-0.8.0-armeabi-v7a.apk"
  }
 }
