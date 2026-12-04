@@ -1,12 +1,12 @@
 {
- "versionCode": 26,
- "versionName": "0.8.0",
- "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.0/Jiyarah-0.8.0.apk",
- "notes_en": "Own profile pages for Syed Ahmad Shah Sirikoti, Syed Muhammad Tayyab Shah and Khwaja Abdur Rahman Chohrvi; Fultali, Chharchina, Jaunpuri and Enayetpur darbars added; one sources list on place pages; a location crash fixed.",
- "notes_bn": "সৈয়দ আহমদ শাহ সিরিকোটি, সৈয়দ মুহাম্মদ তৈয়্যব শাহ ও খাজা আবদুর রহমান চৌহরভীর নিজস্ব প্রোফাইল; ফুলতলী, ছারছীনা, জৌনপুরী ও এনায়েতপুর দরবার যোগ হয়েছে; মাজারের পাতায় সূত্রের একটাই তালিকা; লোকেশনের একটি সমস্যা ঠিক করা হয়েছে।",
+ "versionCode": 27,
+ "versionName": "0.8.1",
+ "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.1/Jiyarah-0.8.1.apk",
+ "notes_en": "Checked place lists: rows that were not shrine names and 41 duplicates removed from Bangladesh; many more shrines in Turkey and other countries from Wikidata and OpenStreetMap; doubtful gazetteer points held back.",
+ "notes_bn": "যাচাই করা মাজার তালিকা: বাংলাদেশের তালিকা থেকে মাজারের নাম নয় এমন লাইন আর ৪১টি দ্বৈত রেকর্ড বাদ; উইকিডাটা ও ওপেনস্ট্রিটম্যাপ থেকে তুরস্কসহ অন্য দেশের আরও অনেক মাজার যোগ; সন্দেহজনক পুরনো তালিকার বিন্দু আপাতত বাদ।",
  "published": "2026-12-03",
  "apk_abi": {
-  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.0/Jiyarah-0.8.0-arm64-v8a.apk",
-  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.0/Jiyarah-0.8.0-armeabi-v7a.apk"
+  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.1/Jiyarah-0.8.1-arm64-v8a.apk",
+  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.1/Jiyarah-0.8.1-armeabi-v7a.apk"
  }
 }
