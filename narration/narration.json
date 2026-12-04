@@ -1,7 +1,7 @@
 {
  "model": "gemini-3.8-flash-tts",
  "voice": "Cruz",
- "generated_at": "2026-12-03T21:00:32Z",
+ "generated_at": "2026-12-04T20:33:36Z",
  "items": {
   "saint/ahmadullah": {
    "bn": {
@@ -9,6 +9,12 @@
     "sha256": "4b8fc49f787bb0f1b786202c830a92225641b3554a6dc551dfe4abfa53076a1d",
     "bytes": 300096,
     "seconds": 50.0
+   },
+   "en": {
+    "file": "saint_ahmadullah_en.mp3",
+    "sha256": "69a3b0fab723d64138a169295e6ebf6a82aa159762c5bdb4137eb721a348ce34",
+    "bytes": 266400,
+    "seconds": 44.3
    }
   },
   "saint/amanat": {
@@ -39,6 +45,12 @@
     "sha256": "ecf3daa4759f02291836a5d0a23a238aa5fb263c8c2c771d468bc0c4ebb3e3e9",
     "bytes": 241488,
     "seconds": 40.2
+   },
+   "en": {
+    "file": "saint_babab_en.mp3",
+    "sha256": "7f0b200e5feedf8ec5cc72c1eb8cadd79d94c36c92035ed84885c3c3da81dcd3",
+    "bytes": 174240,
+    "seconds": 29.0
    }
   },
   "saint/badawi": {
@@ -175,12 +187,28 @@
     "seconds": 36.6
    }
   },
+  "shrine/ajmer": {
+   "bn": {
+    "file": "shrine_ajmer_bn.mp3",
+    "sha256": "9456810fec7b63279bbc0aa5cf40a375acc1e2a91ff3bb85e5bf9d115c09712c",
+    "bytes": 315648,
+    "seconds": 52.5
+   }
+  },
   "shrine/amanat": {
    "bn": {
     "file": "shrine_amanat_bn.mp3",
     "sha256": "a0fe5c5b955d83feeb539790c1973ef36532a83a2a7835d213ac758ac39a4586",
     "bytes": 460656,
     "seconds": 76.7
+   }
+  },
+  "shrine/babafarid": {
+   "bn": {
+    "file": "shrine_babafarid_bn.mp3",
+    "sha256": "15527f8bda5763860dc9f8b35ab474f41cdfcaba2a6c1888eaacf04227dcce37",
+    "bytes": 277056,
+    "seconds": 46.1
    }
   },
   "shrine/bayazid": {
@@ -191,12 +219,76 @@
     "seconds": 84.2
    }
   },
+  "shrine/bektash": {
+   "bn": {
+    "file": "shrine_bektash_bn.mp3",
+    "sha256": "0d8c9f36958dbf3ca717c7c1b370118f23a9be147767d782d88f9cb7c286c4ae",
+    "bytes": 278928,
+    "seconds": 46.4
+   }
+  },
+  "shrine/data": {
+   "bn": {
+    "file": "shrine_data_bn.mp3",
+    "sha256": "3bbd31862cbabdcda1df04ea07d6984000f84045395cfa2f195e4f2859e8d62f",
+    "bytes": 275328,
+    "seconds": 45.8
+   }
+  },
+  "shrine/kaki": {
+   "bn": {
+    "file": "shrine_kaki_bn.mp3",
+    "sha256": "b260a461142f86c5b93c83405e9224f5baeefc15c61fac537f9c99887e01d74e",
+    "bytes": 330192,
+    "seconds": 55.0
+   }
+  },
   "shrine/maizbhandar": {
    "bn": {
     "file": "shrine_maizbhandar_bn.mp3",
     "sha256": "7d6b8ee56630067d31ca840271d2110c00db28f90385d495c0ba464cce322bd2",
     "bytes": 371376,
     "seconds": 61.8
+   }
+  },
+  "shrine/naqshband": {
+   "bn": {
+    "file": "shrine_naqshband_bn.mp3",
+    "sha256": "1e3681cee281e1b9dbf59d71ab22cbb8d72858550440cf4bba84c668280b2134",
+    "bytes": 321120,
+    "seconds": 53.5
+   }
+  },
+  "shrine/nizamuddin": {
+   "bn": {
+    "file": "shrine_nizamuddin_bn.mp3",
+    "sha256": "8da6e848e61d915f2e2d4cdfbdca01097013812c1554bfe5302fde1bc76ec094",
+    "bytes": 337824,
+    "seconds": 56.2
+   }
+  },
+  "shrine/rumi": {
+   "bn": {
+    "file": "shrine_rumi_bn.mp3",
+    "sha256": "d2bcac4e2631d0b4e4d436ee51c7ec627d57ee425f4df232d6457257b2881987",
+    "bytes": 286272,
+    "seconds": 47.7
+   }
+  },
+  "shrine/shahjalal": {
+   "bn": {
+    "file": "shrine_shahjalal_bn.mp3",
+    "sha256": "913d45576d289248f349db8e54432407606c957220d05bb802d0363370b91b16",
+    "bytes": 352800,
+    "seconds": 58.8
+   }
+  },
+  "shrine/yasawi": {
+   "bn": {
+    "file": "shrine_yasawi_bn.mp3",
+    "sha256": "d8afc56193bced8b4b14dd37c0f69274ddce26604d77270513919c2aebd08fd8",
+    "bytes": 303408,
+    "seconds": 50.5
    }
   }
  }
