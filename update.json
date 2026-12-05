@@ -1,12 +1,12 @@
 {
- "versionCode": 29,
- "versionName": "0.8.3",
- "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.3/Jiyarah-0.8.3.apk",
- "notes_en": "Smaller buttons that fit on one line, plainer labels. Home now shows where distances are measured from, with Measure again and a note that distances are approximate.",
- "notes_bn": "বাটন ছোট ও এক লাইনে, সহজ শব্দ। হোমে দেখা যাবে দূরত্ব কোথা থেকে মাপা, সাথে \"আবার মাপুন\" বাটন আর দূরত্ব আনুমানিক হওয়ার নোট।",
+ "versionCode": 30,
+ "versionName": "0.8.4",
+ "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.4/Jiyarah-0.8.4.apk",
+ "notes_en": "Every biography now opens with a picture: the resting place's photo, or a symbolic one. Shrine pages list each source once.",
+ "notes_bn": "প্রতিটি জীবনী এখন ছবি দিয়ে শুরু হয়: মাজারের আসল ছবি, না থাকলে প্রতীকী ছবি। মাজারের পাতায় প্রতিটি তথ্যসূত্র একবারই আসে।",
  "published": "2026-12-05",
  "apk_abi": {
-  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.3/Jiyarah-0.8.3-arm64-v8a.apk",
-  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.3/Jiyarah-0.8.3-armeabi-v7a.apk"
+  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.4/Jiyarah-0.8.4-arm64-v8a.apk",
+  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.4/Jiyarah-0.8.4-armeabi-v7a.apk"
  }
 }
