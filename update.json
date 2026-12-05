@@ -1,12 +1,12 @@
 {
- "versionCode": 30,
- "versionName": "0.8.4",
- "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.4/Jiyarah-0.8.4.apk",
- "notes_en": "Every biography now opens with a picture: the resting place's photo, or a symbolic one. Shrine pages list each source once.",
- "notes_bn": "প্রতিটি জীবনী এখন ছবি দিয়ে শুরু হয়: মাজারের আসল ছবি, না থাকলে প্রতীকী ছবি। মাজারের পাতায় প্রতিটি তথ্যসূত্র একবারই আসে।",
+ "versionCode": 31,
+ "versionName": "0.8.5",
+ "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.5/Jiyarah-0.8.5.apk",
+ "notes_en": "Shajra Sharif of the Silsila-e-Qadiria Alia (Sirikot Sharif): all 45 names, with 19 new sourced biographies and 6 new mazars. Clearer, numbered source lists.",
+ "notes_bn": "সিলসিলায়ে আলিয়া কাদেরিয়ার শাজরা শরিফ (সিরিকোট শরিফ): ৪৫ জনের নাম, সূত্রসহ নতুন ১৯টি জীবনী আর ৬টি নতুন মাজার। তথ্যসূত্র এখন নম্বরসহ আরও পরিষ্কার।",
  "published": "2026-12-05",
  "apk_abi": {
-  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.4/Jiyarah-0.8.4-arm64-v8a.apk",
-  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.4/Jiyarah-0.8.4-armeabi-v7a.apk"
+  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.5/Jiyarah-0.8.5-arm64-v8a.apk",
+  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.5/Jiyarah-0.8.5-armeabi-v7a.apk"
  }
 }
