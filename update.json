@@ -1,12 +1,12 @@
 {
- "versionCode": 28,
- "versionName": "0.8.2",
- "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.2/Jiyarah-0.8.2.apk",
- "notes_en": "Saints can now be found on their own: 109 saint profiles (Sirikot line, Ala Hazrat line, Fultali, Chharchina, Jaunpuri, Enayetpuri, Atroshi, Sureshwar, Shere Bangla and others, and the Companions buried at Baqi, Mu'alla and Uhud). Search finds words in any order. Shere Bangla's mazar at its own point. Prophets' graves added, and old gazetteer tombs (mostly Egypt) shown with an approximate location note.",
- "notes_bn": "ওলিদের এখন আলাদাভাবে খুঁজে পাওয়া যায়: ১০৯ জনের জীবনী (সিরিকোট সিলসিলা, আলা হযরতের ধারা, ফুলতলী, ছারছীনা, জৌনপুরী, এনায়েতপুরী, আটরশি, সুরেশ্বর, শেরে বাংলাসহ আরও অনেকে, আর বাকি, মুআল্লা ও উহুদে শায়িত সাহাবিগণ)। শব্দ যেকোনো ক্রমে লিখলেও সার্চে আসে। শেরে বাংলা (রহ.)-এর মাজার এখন সঠিক জায়গায়। নবীদের কবর যোগ হয়েছে, আর মিশরের পুরনো তালিকার কবরগুলো আনুমানিক অবস্থানসহ দেখানো হচ্ছে।",
+ "versionCode": 29,
+ "versionName": "0.8.3",
+ "apk": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.3/Jiyarah-0.8.3.apk",
+ "notes_en": "Smaller buttons that fit on one line, plainer labels. Home now shows where distances are measured from, with Measure again and a note that distances are approximate.",
+ "notes_bn": "বাটন ছোট ও এক লাইনে, সহজ শব্দ। হোমে দেখা যাবে দূরত্ব কোথা থেকে মাপা, সাথে \"আবার মাপুন\" বাটন আর দূরত্ব আনুমানিক হওয়ার নোট।",
  "published": "2026-12-05",
  "apk_abi": {
-  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.2/Jiyarah-0.8.2-arm64-v8a.apk",
-  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.2/Jiyarah-0.8.2-armeabi-v7a.apk"
+  "arm64-v8a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.3/Jiyarah-0.8.3-arm64-v8a.apk",
+  "armeabi-v7a": "https://github.com/hsmsohrab-aidev/jiyarah-releases/releases/download/v0.8.3/Jiyarah-0.8.3-armeabi-v7a.apk"
  }
 }
